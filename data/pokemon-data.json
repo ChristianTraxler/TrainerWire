@@ -710,6 +710,28 @@
    "Ground"
   ]
  },
+ "Clone Blastoise": {
+  "types": [
+   "Water"
+  ]
+ },
+ "Clone Charizard": {
+  "types": [
+   "Fire",
+   "Flying"
+  ]
+ },
+ "Clone Pikachu": {
+  "types": [
+   "Electric"
+  ]
+ },
+ "Clone Venusaur": {
+  "types": [
+   "Grass",
+   "Poison"
+  ]
+ },
  "Cobalion": {
   "types": [
    "Steel",
