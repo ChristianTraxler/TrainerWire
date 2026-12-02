@@ -44,6 +44,13 @@
 "shiny": true
 }
 ],
+"114": [
+{
+"id": "holiday2026",
+"name": "Holiday attire",
+"shiny": true
+}
+],
 "12": [
 {
 "id": "c48",
@@ -321,6 +328,11 @@
 {
 "id": "c70",
 "name": "Fashion",
+"shiny": true
+},
+{
+"id": "paldea-holiday2026",
+"name": "Paldean holiday attire",
 "shiny": true
 }
 ],
@@ -1334,6 +1346,13 @@
 "shiny": true
 }
 ],
+"465": [
+{
+"id": "holiday2026",
+"name": "Holiday attire",
+"shiny": true
+}
+],
 "466": [
 {
 "id": "cSPRING_2023_INSTINCT",
@@ -1862,6 +1881,13 @@
 {
 "id": "c71",
 "name": "Meloetta hat",
+"shiny": true
+}
+],
+"980": [
+{
+"id": "holiday2026",
+"name": "Holiday attire",
 "shiny": true
 }
 ]

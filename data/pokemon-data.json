@@ -5821,5 +5821,76 @@
   "types": [
    "Grass"
   ]
+ },
+ "Tangela": {
+  "types": [
+   "Grass"
+  ]
+ },
+ "Rolycoly": {
+  "types": [
+   "Rock"
+  ]
+ },
+ "Charjabug": {
+  "types": [
+   "Bug",
+   "Electric"
+  ]
+ },
+ "Cetoddle": {
+  "types": [
+   "Ice"
+  ]
+ },
+ "Tangela wearing holiday attire": {
+  "types": [
+   "Grass"
+  ]
+ },
+ "Tangrowth wearing holiday attire": {
+  "types": [
+   "Grass"
+  ]
+ },
+ "Paldean Wooper wearing holiday attire": {
+  "types": [
+   "Poison",
+   "Ground"
+  ]
+ },
+ "Clodsire wearing holiday attire": {
+  "types": [
+   "Poison",
+   "Ground"
+  ]
+ },
+ "Delibird wearing a holiday ribbon": {
+  "types": [
+   "Ice",
+   "Flying"
+  ]
+ },
+ "Dedenne wearing holiday attire": {
+  "types": [
+   "Electric",
+   "Fairy"
+  ]
+ },
+ "Wooloo wearing holiday attire": {
+  "types": [
+   "Normal"
+  ]
+ },
+ "Sudowoodo wearing holiday attire": {
+  "types": [
+   "Rock"
+  ]
+ },
+ "Charjabug wearing holiday attire": {
+  "types": [
+   "Bug",
+   "Electric"
+  ]
  }
 }
