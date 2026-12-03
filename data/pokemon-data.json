@@ -5892,5 +5892,138 @@
    "Bug",
    "Electric"
   ]
+ },
+ "Type: Null": {
+  "types": [
+   "Normal"
+  ]
+ },
+ "Silvally": {
+  "types": [
+   "Normal"
+  ]
+ },
+ "Poipole": {
+  "types": [
+   "Poison"
+  ]
+ },
+ "Yungoos": {
+  "types": [
+   "Normal"
+  ]
+ },
+ "Pikachu wearing Elio’s cap": {
+  "types": [
+   "Electric"
+  ]
+ },
+ "Pikachu wearing Selene’s beanie": {
+  "types": [
+   "Electric"
+  ]
+ },
+ "Pikachu wearing Elio’s hat": {
+  "types": [
+   "Electric"
+  ]
+ },
+ "Pikachu wearing Selene’s hat": {
+  "types": [
+   "Electric"
+  ]
+ },
+ "Oricorio (Baile Style)": {
+  "types": [
+   "Fire",
+   "Flying"
+  ]
+ },
+ "Oricorio (Pom-Pom Style)": {
+  "types": [
+   "Electric",
+   "Flying"
+  ]
+ },
+ "Oricorio (Pa’u Style)": {
+  "types": [
+   "Psychic",
+   "Flying"
+  ]
+ },
+ "Oricorio (Sensu Style)": {
+  "types": [
+   "Ghost",
+   "Flying"
+  ]
+ },
+ "Pikipek": {
+  "types": [
+   "Normal",
+   "Flying"
+  ]
+ },
+ "Crabrawler": {
+  "types": [
+   "Fighting"
+  ]
+ },
+ "Komala": {
+  "types": [
+   "Normal"
+  ]
+ },
+ "Bruxish": {
+  "types": [
+   "Water",
+   "Psychic"
+  ]
+ },
+ "Grubbin": {
+  "types": [
+   "Bug"
+  ]
+ },
+ "Oranguru": {
+  "types": [
+   "Normal",
+   "Psychic"
+  ]
+ },
+ "Alolan Grimer": {
+  "types": [
+   "Poison",
+   "Dark"
+  ]
+ },
+ "Unown A": {
+  "types": [
+   "Psychic"
+  ]
+ },
+ "Unown M": {
+  "types": [
+   "Psychic"
+  ]
+ },
+ "Unown N": {
+  "types": [
+   "Psychic"
+  ]
+ },
+ "Unown O": {
+  "types": [
+   "Psychic"
+  ]
+ },
+ "Unown S": {
+  "types": [
+   "Psychic"
+  ]
+ },
+ "Unown U": {
+  "types": [
+   "Psychic"
+  ]
  }
 }

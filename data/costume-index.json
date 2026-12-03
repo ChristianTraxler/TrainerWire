@@ -988,6 +988,26 @@
 "id": "worlds2026",
 "name": "World Championships 2026",
 "shiny": true
+},
+{
+"id": "elio-cap",
+"name": "Elio's cap",
+"shiny": true
+},
+{
+"id": "selene-beanie",
+"name": "Selene's beanie",
+"shiny": true
+},
+{
+"id": "elio-hat",
+"name": "Elio's hat",
+"shiny": true
+},
+{
+"id": "selene-hat",
+"name": "Selene's hat",
+"shiny": true
 }
 ],
 "26": [
