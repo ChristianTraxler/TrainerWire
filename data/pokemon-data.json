@@ -6025,5 +6025,32 @@
   "types": [
    "Psychic"
   ]
+ },
+ "Aipom": {
+  "types": [
+   "Normal"
+  ]
+ },
+ "Bonsly": {
+  "types": [
+   "Rock"
+  ]
+ },
+ "Pikachu wearing a party top hat": {
+  "types": [
+   "Electric"
+  ]
+ },
+ "Jigglypuff wearing a ribbon": {
+  "types": [
+   "Normal",
+   "Fairy"
+  ]
+ },
+ "Hoothoot wearing a New Year’s outfit": {
+  "types": [
+   "Normal",
+   "Flying"
+  ]
  }
 }
