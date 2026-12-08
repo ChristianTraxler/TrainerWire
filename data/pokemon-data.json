@@ -1590,7 +1590,10 @@
   "types": [
    "Dragon",
    "Ground"
-  ]
+  ],
+  "cp": "2174–2264",
+  "cpBoost": "2718–2830",
+  "weather": "Windy or Sunny"
  },
  "Gardevoir": {
   "types": [
@@ -3978,7 +3981,10 @@
  "Rillaboom": {
   "types": [
    "Grass"
-  ]
+  ],
+  "cp": "1817–1899",
+  "cpBoost": "2272–2374",
+  "weather": "Sunny"
  },
  "Riolu": {
   "types": [

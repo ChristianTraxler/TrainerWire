@@ -1,7 +1,7 @@
 // --- CONSTANTS ---
 const COMMUNITY_NAME = "TrainerWire";
 const COMMUNITY_TAGLINE = "Your Local Pokémon GO Event & News Center";
-const APP_VERSION = "4.101";
+const APP_VERSION = "4.102";
 const REPORT_EMAIL = "reportissue2trainerwire@gmail.com";
 
 // --- POKEMON IMAGE LOOKUP ---
@@ -9155,7 +9155,7 @@ function renderDetailSection(title, emoji, items, color, th, showImages, noSpark
       untiered.push(item);
     }
   });
-  const tierKeys = (() => { const keys = Object.keys(tiered); const idx = k => keys.indexOf(k); return keys.slice().sort((a,b)=>{const ba=TIER_BOTTOM.indexOf(a),bb=TIER_BOTTOM.indexOf(b); if(ba<0 && bb<0) return idx(a)-idx(b); if(ba>=0 && bb>=0) return ba-bb; return ba<0?-1:1;}); })();
+  const tierKeys = (() => { const keys = Object.keys(tiered); const idx = k => keys.indexOf(k); const out = keys.slice().sort((a,b)=>{const ba=TIER_BOTTOM.indexOf(a),bb=TIER_BOTTOM.indexOf(b); if(ba<0 && bb<0) return idx(a)-idx(b); if(ba>=0 && bb>=0) return ba-bb; return ba<0?-1:1;}); for (const [t,f] of [["3-Star Raids","5-Star Raids"]]) { const i=out.indexOf(t), j=out.indexOf(f); if (i>j && j>=0) { out[i]=f; out[j]=t; } } return out; })();
   // If no tiers found AND no items have source-bucket markers, render flat with card layout on tablet+
   const hasSourceMarkers = items.some(it =>
     /\([^)]*Super Mega Raid[^)]*\)/i.test(it) ||
