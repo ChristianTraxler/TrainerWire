@@ -6091,5 +6091,26 @@
    "Fire",
    "Ghost"
   ]
+ },
+ "Clobbopus": {
+  "types": [
+   "Fighting"
+  ]
+ },
+ "Galarian Farfetch'd": {
+  "types": [
+   "Fighting"
+  ]
+ },
+ "Medicham": {
+  "types": [
+   "Fighting",
+   "Psychic"
+  ]
+ },
+ "Galarian Farfetch’d": {
+  "types": [
+   "Fighting"
+  ]
  }
 }
