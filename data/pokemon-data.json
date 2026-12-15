@@ -1391,6 +1391,11 @@
    "Fairy"
   ]
  },
+ "Finneon": {
+  "types": [
+   "Water"
+  ]
+ },
  "Flamigo": {
   "types": [
    "Flying",
@@ -1864,6 +1869,11 @@
   "cp": "2260–2351",
   "cpBoost": "2825–2939",
   "weather": "Sunny"
+ },
+ "Grovyle": {
+  "types": [
+   "Grass"
+  ]
  },
  "Growlithe": {
   "types": [
@@ -3943,6 +3953,11 @@
   "cpBoost": "1658–1748",
   "weather": "Snow"
  },
+ "Remoraid": {
+  "types": [
+   "Water"
+  ]
+ },
  "Reshiram": {
   "types": [
    "Dragon",
@@ -4930,6 +4945,12 @@
   "cp": "1169–1235",
   "cpBoost": "1461–1544",
   "weather": "Sunny or Snow"
+ },
+ "Stunky": {
+  "types": [
+   "Poison",
+   "Dark"
+  ]
  },
  "Sudowoodo": {
   "types": [
