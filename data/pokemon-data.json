@@ -6079,5 +6079,17 @@
    "Normal",
    "Flying"
   ]
+ },
+ "Armarouge": {
+  "types": [
+   "Fire",
+   "Psychic"
+  ]
+ },
+ "Ceruledge": {
+  "types": [
+   "Fire",
+   "Ghost"
+  ]
  }
 }
