@@ -1,7 +1,7 @@
 // --- CONSTANTS ---
 const COMMUNITY_NAME = "TrainerWire";
 const COMMUNITY_TAGLINE = "Your Local Pokémon GO Event & News Center";
-const APP_VERSION = "4.107";
+const APP_VERSION = "4.108";
 const REPORT_EMAIL = "reportissue2trainerwire@gmail.com";
 
 // --- POKEMON IMAGE LOOKUP ---
@@ -9031,6 +9031,76 @@ const GO_MEGA_AVAILABLE_DEX = new Set([
   380, 381, 384, 428, 445, 448, 460, 475, 531, 652, 655, 658, 687, 719, 870
 ]);
 
+// Scheduled Mega releases, so the "Unreleased" chip and the "Mega Available" pill flip on their
+// own the moment a Mega becomes catchable, with no edit needed on the day. Two sources:
+//  1. AUTOMATIC: every EVENTS card (Season cards excluded) whose bosses list a Mega raid ("Mega X (Mega)" or
+//     "Mega X (Super Mega Raid)", incl. dailyRaids superMegaRaid/megaRaids) counts as that
+//     Mega's release at the card's start time (getEventStartDate, local time). Adding the
+//     event card is all it takes.
+//  2. MANUAL: GO_MEGA_RELEASE_AT below, for a debut that has no event card yet or whose card
+//     doesn't list the boss. Same local wall-clock format as GO_SHINY_RELEASE_AT.
+// The earliest of the two wins. Built lazily on first use so EVENTS is fully defined.
+const GO_MEGA_RELEASE_AT = {
+  // "slug-mega": "YYYY-MM-DDTHH:MM:SS",
+};
+let _goMegaReleaseCache = null;
+function goMegaReleaseSchedule() {
+  if (_goMegaReleaseCache) return _goMegaReleaseCache;
+  const bySlug = {}; // slug -> { at: Date, dex }
+  const put = (slug, dex, at) => {
+    if (!slug || !(at instanceof Date) || isNaN(at)) return;
+    const cur = bySlug[slug];
+    if (!cur || at < cur.at) bySlug[slug] = { at, dex: cur && cur.dex != null ? cur.dex : dex };
+  };
+  const fromBoss = (raw, at) => {
+    const label = String(raw || "").replace(/[★✨]/g, "").replace(/\s+/g, " ").trim();
+    const tier = ((label.match(/\(([^)]*)\)\s*$/) || [])[1] || "").trim();
+    if (!/^(Mega|Super Mega Raid)$/i.test(tier)) return;
+    const m = label.replace(/\s*\([^)]*\)\s*$/, "").match(/^Mega\s+(.+?)(?:\s+([XY]))?$/);
+    if (!m) return;
+    const base = m[1].trim();
+    const dex = DEX[base];
+    if (typeof dex !== "number") return;
+    const slug = base.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-mega" + (m[2] ? "-" + m[2].toLowerCase() : "");
+    put(slug, dex, at);
+  };
+  (typeof EVENTS !== "undefined" ? EVENTS : []).forEach(ev => {
+    const d = ev && ev.details;
+    if (!d || !ev.date) return;
+    // Season cards list Megas "featured sometime this Season", not a raid window starting on the
+    // Season's first day, so they must never count as a release.
+    if (/^Season:/i.test(ev.title || "") || /\/Seasons\//.test(ev.iconImg || "")) return;
+    const at = getEventStartDate(ev);
+    const tagged = tier => b => fromBoss(/\([^)]*\)\s*$/.test(String(b)) ? b : `${b} (${tier})`, at);
+    (d.bosses || []).forEach(b => fromBoss(b, at));
+    (d.dailyRaids || []).forEach(day => {
+      (day.superMegaRaid || []).forEach(tagged("Super Mega Raid"));
+      (day.megaRaids || []).forEach(tagged("Mega"));
+    });
+  });
+  Object.entries(GO_MEGA_RELEASE_AT).forEach(([slug, at]) => {
+    const base = slug.replace(/-mega(-[xyz])?$/, "");
+    const name = Object.keys(DEX).find(n => n.toLowerCase().replace(/[^a-z0-9]+/g, "-") === base);
+    put(slug, name ? DEX[name] : null, new Date(at));
+  });
+  return (_goMegaReleaseCache = bySlug);
+}
+// True once a scheduled release for this exact form slug has passed.
+function goMegaScheduledReleased(slug) {
+  const r = goMegaReleaseSchedule()[slug];
+  return !!r && r.at <= new Date();
+}
+// "Is any Mega of this species out in GO right now": the static list, or a scheduled release that has passed.
+function goMegaAvailableForDex(dex) {
+  if (GO_MEGA_AVAILABLE_DEX.has(dex)) return true;
+  const now = new Date();
+  return Object.values(goMegaReleaseSchedule()).some(r => r.dex === dex && r.at <= now);
+}
+// The "Unreleased" chip on a form card: never-released forms, minus any whose scheduled release has passed.
+function goFormUnreleased(slug) {
+  return GO_UNRELEASED_SLUGS.has(slug) && !goMegaScheduledReleased(slug);
+}
+
 // Type badge art for the 18 types (assets/pokemon-images/pokemon-types/POKEMON_TYPE_<TYPE>.png).
 // Accepts either the GO index's lowercase slug ("fire") or this project's capitalised
 // TYPE_COLORS key ("Fire"), and returns null for anything outside the 18 so callers fall back to
@@ -11954,7 +12024,7 @@ function renderGoPokedexDetailsBody(go, data, th, isMobile) {
   // so the answer is the same whichever form is selected. See GO_MEGA_AVAILABLE_DEX for why the
   // dittobase image path — not MEGA_EVOS, not flags.isTradable — is the source of truth.
   if (typeof go.dexNum === "number") {
-    const megaOut = GO_MEGA_AVAILABLE_DEX.has(go.dexNum);
+    const megaOut = goMegaAvailableForDex(go.dexNum);
     const pill = (color, rgb, text) => `<span style="display:inline-flex;align-items:center;padding:2px 10px;border-radius:999px;background:rgba(${rgb},${th.dark ? "0.18" : "0.14"});border:1px solid rgba(${rgb},0.35);color:${color};font-size:11px;font-weight:800;white-space:nowrap">${text}</span>`;
     addRow("Mega Available", megaOut ? pill("#2ECC71", "46,204,113", "Yes") : pill("#E74C3C", "231,76,60", "No"));
   }
@@ -12748,7 +12818,7 @@ function renderGoImageCard(go, data, primaryColor, th, isMobile) {
   // Bulbasaur ~0.35 vs Ivysaur ~0.70) and a fixed percent can't frame both well.
   // Forms Pokemon GO has never released still get a full card (the art exists and people look it
   // up), but say so next to the name so nobody reads it as catchable.
-  const unreleasedChip = GO_UNRELEASED_SLUGS.has(go.slug)
+  const unreleasedChip = goFormUnreleased(go.slug)
     ? `<span style="display:inline-flex;align-items:center;padding:2px 9px;border-radius:999px;background:rgba(231,76,60,${th.dark ? "0.18" : "0.14"});border:1px solid rgba(231,76,60,0.35);color:#E74C3C;font-size:11px;font-weight:800;letter-spacing:0.3px;white-space:nowrap;vertical-align:middle;margin-left:8px">Unreleased</span>`
     : "";
   // Lightning background for Electric-type cards — DISABLED for now, kept for later.
