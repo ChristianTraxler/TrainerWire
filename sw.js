@@ -1,4 +1,4 @@
-const CACHE_VERSION = "4.108";
+const CACHE_VERSION = "4.109";
 const CACHE_NAME = `trainerwire-v${CACHE_VERSION}`;
 
 // App shell — pre-cached on install

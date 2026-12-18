@@ -1,7 +1,7 @@
 // --- CONSTANTS ---
 const COMMUNITY_NAME = "TrainerWire";
 const COMMUNITY_TAGLINE = "Your Local Pokémon GO Event & News Center";
-const APP_VERSION = "4.108";
+const APP_VERSION = "4.109";
 const REPORT_EMAIL = "reportissue2trainerwire@gmail.com";
 
 // --- POKEMON IMAGE LOOKUP ---
@@ -2054,6 +2054,108 @@ function eventsForList(list) {
 }
 
 const ANNOUNCEMENTS = [
+  { id: 98, date: "2026-12-18", published: "2026-12-18", updated: "2026-12-18", lastUpdated: "December 18, 2026 at 1:15 PM", title: "Reshiram and the Lucky Trinket ring in the new year on the GO Pass: January!", tag: "News", url: "https://pokemongo.com/en/news/go-pass-january-2027", icon: "assets/pokemon-images/National-Dex/regular/Gen-5_Unova/0643.webp", heroImg: "assets/News/go-pass-january-2027.webp", body: "GO Pass: January runs Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, with an Encounter with Reshiram (Shiny possible), Rare Candy XL, a Premium Battle Pass, and a Lucky Egg on the free track. GO Pass Deluxe (US$7.99) adds a Lucky Trinket as its final reward plus extra Pokémon encounters, while GO Pass Deluxe + 10 Ranks (US$9.99) also auto-ranks up to Rank 11. There's no daily GO Points limit from Saturday, January 30 to Sunday, January 31, and rewards unlocked in the GO Pass expire Thursday, February 4, at 10:00 a.m. local time.", fullBody: "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January, running Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time. Rank up the free track for a Reshiram encounter (Shiny possible), Rare Candy XL, a Premium Battle Pass, and a Lucky Egg, or upgrade to GO Pass Deluxe to finish with a Lucky Trinket. Full rewards, milestone bonuses, and Web Store gifts are below.", sections: [
+    { heading: "GO Pass: January", icon: "📅", items: [
+      "From Tuesday, January 5, at 10:00 a.m. to Tuesday, February 2, 2027, at 10:00 a.m. local time, the GO Pass and GO Pass Deluxe for January will be available in Pokémon GO!"
+    ] },
+    { heading: "Event Window", items: [
+      "Starts: Tuesday, January 5 at 10:00 AM local time",
+      "Ends: Tuesday, February 2 at 10:00 AM local time",
+      "No daily GO Points limit: Saturday, January 30 at 12:00 AM to Sunday, January 31 at 11:59 PM local time",
+      "Rewards expire: Thursday, February 4 at 10:00 AM local time",
+      "Lucky Trinket expires: Sunday, February 7, 2027 at 11:59 PM local time"
+    ] },
+    { heading: "GO Pass and GO Pass Deluxe", icon: "assets/pokemon-images/Items/go_pass_deluxe.webp", items: [
+      "Trainers will automatically receive GO Pass: January on Tuesday, January 5, at 10:00 a.m. local time. You can collect GO Points and rank up to get additional rewards through Tuesday, February 2, at 10:00 a.m. local time.^",
+      "Additionally, from Saturday, January 30, at 12:00 a.m. to Sunday, January 31, at 11:59 p.m. local time, there’s no daily limit for how many GO Points you can earn!",
+      "For US$7.99*, Trainers can upgrade to the GO Pass Deluxe, a paid version of the GO Pass that offers upgraded rewards and faster progression.",
+      "For US$9.99*, Trainers can upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Points to reach Rank 11.",
+      "While progressing through the GO Pass Deluxe, you’ll be able to claim all of the rewards from both the free GO Pass and GO Pass Deluxe. You can upgrade to a GO Pass Deluxe at any time and still collect rewards from previously unlocked ranks.",
+      "Rewards unlocked in the GO Pass will expire on Thursday, February 4, at 10:00 a.m. local time, so be sure to claim your rewards before they’re gone!"
+    ] },
+    { heading: "GO Pass (Free) Rewards", items: [
+      "Complete Pass Tasks to rank up your GO Pass to earn the following rewards.",
+      { text: "Encounter with Reshiram (Shiny possible) ✨", img: "assets/pokemon-images/National-Dex/regular/Gen-5_Unova/0643.webp" },
+      { text: "Rare Candy XL", img: "assets/pokemon-images/Items/RareXLCandy_PSD.png" },
+      { text: "Premium Battle Pass", img: "assets/pokemon-images/Items/premium-raid-pass.png" },
+      { text: "Lucky Egg", img: "assets/pokemon-images/Items/luckyegg.png" },
+      { text: "And even more goodies!", img: "assets/pokemon-images/icons/plus-icon.png" }
+    ] },
+    { heading: "GO Pass Deluxe ($7.99)", items: [
+      "Trainers who upgrade to the GO Pass Deluxe can also earn the following rewards.",
+      { text: "A Lucky Trinket", img: "assets/pokemon-images/Items/lucky_friend_applicator.png" },
+      { text: "Additional encounters with even more Pokémon!", img: "assets/pokemon-images/icons/QuestPokemonReward.png" },
+      { text: "And even more goodies!", img: "assets/pokemon-images/icons/plus-icon.png" }
+    ] },
+    { heading: "GO Pass Deluxe + 10 Ranks ($9.99)", items: [
+      { text: "Everything in GO Pass Deluxe", img: "assets/pokemon-images/Items/go_pass_deluxe.webp" },
+      { text: "Automatically earn enough GO Points to reach Rank 11", img: "assets/pokemon-images/icons/item_pass_point_01.png" }
+    ] },
+    { heading: "Tier 1 — Rank 1 Milestone", items: [
+      "Increased XP for increasing Friendship levels.",
+      "2× Friendship bonus damage in raids."
+    ] },
+    { heading: "Tier 2 — Rank 25 Milestone (Free)", items: [
+      "Open up to 40 Gifts per day.",
+      "Receive up to 125 Gifts per day from spinning PokéStop and Gym Photo Discs.",
+      "Hold 10 more Gifts in your Item Bag."
+    ] },
+    { heading: "Tier 2 — Rank 25 Milestone (Deluxe Upgrade)", items: [
+      "Upgrade to the GO Pass Deluxe to strengthen this bonus.",
+      "Open up to 50 Gifts per day.",
+      "Receive up to 150 Gifts per day from spinning PokéStop and Gym Photo Discs.",
+      "Hold up to 20 more Gifts in your Item Bag."
+    ] },
+    { heading: "Tier 3 — Rank 50 Milestone", items: [
+      "2× Daily Adventure Incense duration."
+    ] },
+    { heading: "Tier 4 — Rank 75 Milestone", items: [
+      "Increased XP and Stardust from hatching Eggs."
+    ] },
+    { heading: "Lucky Trinket", icon: "assets/pokemon-images/Items/lucky_friend_applicator.png", items: [
+      "The Lucky Trinket will return as the final reward in this month’s GO Pass Deluxe.",
+      "A Lucky Trinket is a one-time-use item that can be used to turn one friend from your Friend List into a Lucky Friend. When used, the Lucky Trinket will set the status of you and your chosen friend to Lucky, even if you aren’t Best Friends yet! When you’re Lucky Friends with someone, the next time you trade with each other, both Pokémon will become Lucky Pokémon. After the trade, your Lucky Friend status will be cleared.",
+      "This exciting item will only stay in your Item Bag for a limited time, so don’t forget to use it! The Lucky Trinket earned as a part of GO Pass: January will expire on Sunday, February 7, 2027, at 11:59 p.m. local time, regardless of when you claimed it.",
+      "You must be at least Great Friends with the Trainer you wish to apply your Lucky Trinket to. You cannot use a Lucky Trinket with a Trainer you are currently Lucky Friends with. Using a Lucky Trinket on a friend does not change the distance at which you can complete a trade. If you do not want to allow other Trainers to use their Lucky Trinkets on you, you can disable this permission in your Settings page."
+    ] },
+    { heading: "Web Store — GO Pass Deluxe: January (Gift with Purchase)", items: [
+      "The GO Pass Deluxe, the paid version of the GO Pass, will also be available on the Pokémon GO Web Store! Your GO Pass Deluxe purchased via the Pokémon GO Web Store will activate as soon as the GO Pass begins.",
+      "Trainers who upgrade to GO Pass Deluxe: January on the Pokémon GO Web Store will receive the following as a gift with purchase.",
+      { text: "10 Ultra Balls", img: "assets/pokemon-images/Items/ultraball_sprite.png" },
+      { text: "5 Max Revives", img: "assets/pokemon-images/Items/Max-revive.png" },
+      { text: "1 Premium Battle Pass", img: "assets/pokemon-images/Items/premium-raid-pass.png" },
+      { text: "5 Max Potions", img: "assets/pokemon-images/Items/Max-potion.png" }
+    ] },
+    { heading: "Web Store — GO Pass Deluxe: January + 10 Ranks (Gift with Purchase)", items: [
+      "Trainers who upgrade to GO Pass Deluxe: January + 10 Ranks on the Pokémon GO Web Store will receive the following as a gift with purchase.",
+      { text: "10 Ultra Balls", img: "assets/pokemon-images/Items/ultraball_sprite.png" },
+      { text: "5 Max Revives", img: "assets/pokemon-images/Items/Max-revive.png" },
+      { text: "2 Premium Battle Passes", img: "assets/pokemon-images/Items/premium-raid-pass.png" },
+      { text: "5 Max Potions", img: "assets/pokemon-images/Items/Max-potion.png" }
+    ] },
+    { heading: "GO Pass Deluxe: January Ultra Box (Web Store Exclusive)", items: [
+      "Or stock up on the essentials alongside your upgrade with the web-exclusive GO Pass Deluxe: January Ultra Box, which includes the following as a gift with purchase!",
+      { text: "20 Ultra Balls", img: "assets/pokemon-images/Items/ultraball_sprite.png" },
+      { text: "10 Max Revives", img: "assets/pokemon-images/Items/Max-revive.png" },
+      { text: "5 Premium Battle Passes", img: "assets/pokemon-images/Items/premium-raid-pass.png" },
+      { text: "10 Max Potions", img: "assets/pokemon-images/Items/Max-potion.png" }
+    ] },
+    { heading: "Notes", items: [
+      "*All prices listed are in USD or the equivalent pricing tier in your local currency.",
+      "^Please note, you may have different Pass Task and activity rewards than other Trainers.",
+      "*You might even encounter a Shiny Reshiram—if you’re lucky!",
+      "Please be aware of your surroundings and follow guidelines from local health authorities when playing Pokémon GO. Upcoming events are subject to change. Be sure to follow us on social media, opt in to receiving push notifications, and subscribe to our emails to stay updated.",
+      "—The Pokémon GO team"
+    ] },
+    { heading: "Tips", items: [
+      "Reshiram headlines the free GO Pass track this month and can be Shiny. Push for the encounter and check before you move on.",
+      "The Lucky Trinket is the final reward of GO Pass Deluxe, so you need to reach the end of the Deluxe track to earn it. It expires Sunday, February 7, 2027, at 11:59 p.m. local time no matter when you claim it, so plan a Lucky trade with a Great Friend or better before then.",
+      "Use the no-daily-GO-Points-limit window, Saturday, January 30 at 12:00 AM to Sunday, January 31 at 11:59 PM local time, to catch up on ranks before the pass ends on February 2.",
+      "Rank 1 boosts Friendship XP and doubles Friendship bonus damage in raids, so raid with Best Friends this month.",
+      "You can upgrade to GO Pass Deluxe at any time and still collect rewards from ranks you already unlocked.",
+      "Claim every earned GO Pass reward before Thursday, February 4 at 10:00 AM local time. After that they're gone."
+    ] }
+  ] },
   { id:97, date:"2026-12-17", published:"2026-12-17", updated:"2026-12-17", lastUpdated:"December 17, 2026 at 1:50 PM", title:"A chilling spectral presence arrives for Froslass Super Mega Raid Day!", tag:"News", url:"https://pokemongo.com/en/news/froslass-super-mega-raid-day-2027", icon:"assets/pokemon-images/Mega/regular/Gen-4_Sinnoh/0478_mega.webp", heroImg:"assets/News/froslass-super-mega-raid-day-2027.webp", body:"Froslass Super Mega Raid Day runs Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time. Mega Froslass will make its Pokémon GO debut in Super Mega Raids, and its Mega Level can be increased all the way to Super Max for the first time. A Global Challenge, free event bonuses, Timed Research with a Premium Battle Pass and a Houndoom encounter, and a US$4.99 event ticket are all part of the event.", fullBody:"Mega Froslass will make its Pokémon GO debut in Super Mega Raids on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time. If you’re lucky, you may encounter a Shiny one. You’ll be able to increase Mega Froslass’s Mega Level all the way up to Super Max Level for the first time in Pokémon GO. Froslass will now be able to use an additional Charged Attack, Ice-type Weather Ball+, when it’s Mega Evolved: 50 power in Trainer Battles and 125 power in Raid Battles, with power increasing with the Pokémon’s Mega Level. You must increase a Pokémon’s Mega Level to the third level, Max, before you can increase it to Super Max, and you’ll need that Pokémon’s Mega Energy from Mega Raids to power it up. A Global Challenge runs from Friday, January 8, at 5:00 p.m. PST to Saturday, January 9, 2027, at 8:00 p.m. PST; based on the results, Mega Froslass receives bonuses from Monday, January 11, at 12:00 p.m. PST until Sunday, January 24, at 12:00 p.m. PST: boosted Ice-type Weather Ball+ base power for Mega Froslass at the first Mega Level or higher (not in the GO Battle League) and boosted CP for Mega Froslass at Super Max Level, based on the number of tiers completed. Event bonuses include a Remote Raid limit of 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST, up to six free Raid Passes from spinning Gym Photo Discs, Mega Level 1 unlocked on Froslass caught from Super Mega Raids, and an increased chance of encountering Shiny Froslass from Super Mega Raids. Timed Research earns a Premium Battle Pass and an encounter with Houndoom. A US$4.99 ticket (or the equivalent pricing tier in your local currency) adds up to 14 Raid Passes from spinning Gym Photo Discs, an increased chance to get Rare Candy XL from Raid Battles, and an additional 5,000 XP and 5,000 Stardust from Super Mega Raids, effective Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time, and is available in the in-game shop until 5:00 p.m. local time that day. The Froslass Super Mega Raid Day Ultra Ticket Box (US$4.99) in the Pokémon GO Web Store includes an event ticket and a bonus Premium Battle Pass at no additional cost.", sections:[{"heading": "When", "items": ["Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time", "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST."]}, {"heading": "Mega-Evolved Pokémon Debut", "icon": "✨", "showImages": true, "items": ["The following Pokémon will make its Pokémon GO debut in Super Mega Raids!", {"name": "Mega Froslass"}, "*If you’re lucky, you may encounter a Shiny one!"]}, {"heading": "New Mega Level: Super Max", "items": ["Now you’ll be able to increase Mega Froslass’s Mega Level all the way up to Super Max Level for the first time in Pokémon GO! Learn more here.", "As discovered during Mega Finale, Pokémon that are eligible to unlock Super Max level can learn an additional Charged Attack while they’re Mega Evolved! Learn more here", "Froslass will now be able to use an additional Charged Attack, Ice-type Weather Ball+, when it’s Mega Evolved.", "Trainer Battles: 50 power", "Raid Battles: 125 power", "The power of this attack will increase with the Pokémon’s Mega Level!", "Remember: You must increase a Pokémon’s Mega Level to the third level, Max, before you can increase it to Super Max.", "Participate in Mega Raids to help your Pokémon reach Super Max Level as Mega Evolving alone won’t be enough—you’ll need to use that Pokémon’s Mega Energy to power it up!"]}, {"heading": "Global Challenge", "items": ["Get ready to take on a Global Challenge in celebration of Froslass Super Mega Raid Day event! Work with Trainers around the world to unlock as many tiers of the Global Challenge as possible by completing Raid Battles! The more tiers completed, the greater the bonus reward will be for Mega Froslass.", "The challenge will be active from Friday, January 8, at 5:00 p.m. PST to Saturday, January 9, 2027, at 8:00 p.m. PST.", "Based on the results of the Global Challenge, Mega Froslass will receive the following bonuses from Monday, January 11, at 12:00 p.m. PST until Sunday, January 24, at 12:00 p.m. PST", "For Mega Froslass at the first Mega Level or higher, Ice-type Weather Ball+ will have its base power boosted.* **", "Mega Froslass at Super Max Level will have its CP boosted.**", "*Bonus does not apply in the GO Battle League.", "**The boost is based on the number of Global Challenge tiers that have been completed."]}, {"heading": "Event Bonuses", "items": ["Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST.", "Receive up to six free Raid Passes from spinning Gym Photo Discs.", "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked.", "Increased chance of encountering Shiny Froslass from Super Mega Raids."]}, {"heading": "Timed Research", "items": ["Timed Research will be available to Trainers during the event! Complete the research tasks to earn a Premium Battle Pass and an encounter with Houndoom.", "Please note that Timed Research expires. The tasks associated with Timed Research must be completed and their rewards must be claimed before the Timed Research ends."]}, {"heading": "Event Ticket", "items": ["For US$4.99 (or the equivalent pricing tier in your local currency), you can purchase a ticket that grants the following bonuses.*", "Receive up to 14 Raid Passes from spinning Gym Photo Discs.", "Increased chance to get Rare Candy XL from Raid Battles.", "An additional 5,000 XP from Super Mega Raids.", "An additional 5,000 Stardust from Super Mega Raids.", "These bonuses will be effective on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time.", "Trainers will be able to purchase and gift tickets to any of their Pokémon GO friends that they have achieved a Friendship level of Great Friends or higher with. Please note that purchases—including those made for other Trainers—are non-refundable (subject to applicable law and the exceptions set forth in the Terms of Service). Tickets cannot be purchased with PokéCoins.", "*Please note that this ticket will only be available in the in-game shop until Saturday, January 9, 2027, at 5:00 p.m. local time."]}, {"heading": "Where can I find Super Mega Raids?", "items": ["Super Mega Raids will take great teamwork and may only appear at certain Gyms, so we’re making it easier to find both these raids and other Trainers to help you take them on!", "You can visit the Map to see the locations where Super Mega Raids might appear during an event, in addition to those in progress.", "You can also filter the map, or check out nearby Events, to see nearby community meetups days in advance, allowing you to plan more seamlessly. These community meetups are hosted by a Community Ambassador, who receives official support to run Pokémon GO events for their communities. If there are no Community Ambassadors near you, you can also search for and find the meetups closest to you.", "If you’ve never attended a meetup before, Super Mega Raids are a great reason to go out and meet your local community of Trainers for the first time. Coordinate more easily with friends, family, and other Trainers to raise the odds of success in battle together!"]}, {"heading": "Pokémon GO Web Store – Froslass Super Mega Raid Day Ultra Ticket Box", "items": ["The Froslass Super Mega Raid Day Ultra Ticket Box will be available for US$4.99 (or the equivalent pricing tier in your local currency) and includes both an event ticket and a bonus Premium Battle Pass at no additional cost!", "Check it out in the Pokémon GO Web Store soon! You never know what else you may find."]}, {"heading": "Notes", "items": ["Article links: Learn more here (https://pokemongo.com/news/mega-evolution-2026-update), Learn more here (https://pokemongo.com/news/more-mega-updates-2026), Map (https://pokemongo.com/map), Events (https://pokemongo.com/events), Learn more and find your community (https://pokemongo.com/find-your-community), Pokémon GO Web Store (https://store.pokemongo.com/)", "Please be aware of your surroundings and follow guidelines from local health authorities when playing Pokémon GO. Upcoming events are subject to change. Be sure to follow us on social media, opt in to receiving push notifications, and subscribe to our emails to stay updated.", "—The Pokémon GO team"]}] },
   { id: 96, date: "2026-12-15", published: "2026-12-15", updated: "2026-12-15", lastUpdated: "December 15, 2026 at 4:12 PM", title: "Winter Marathon: Warming Up: Shiny Clobbopus Debut", tag: "News", url: "https://pokemongo.com/en/news/winter-marathon-warming-up-2027", icon: "assets/pokemon-images/National-Dex/regular/Gen-8_Galar/0852.webp", heroImg: "assets/News/winter-marathon-warming-up-2027.webp", body: "Warm up for a new year of adventure during Winter Marathon: Warming Up! Shiny Clobbopus makes its Pokémon GO debut, and there’s an increased chance to encounter Shiny Machop and Shiny Scraggy. The event runs Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time, with fighting-themed wild encounters, 5 km Egg hatches, Field Research, a free Timed Research with an encounter with Pikachu wearing a marathon visor, and the GO Pass: Winter Marathon.", fullBody: "Winter Marathon: Warming Up runs Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time. For the first time in Pokémon GO, you’ll be able to encounter Shiny Clobbopus, if you’re lucky! There’s also an increased chance to encounter Shiny Machop and Shiny Scraggy. Reach Major Milestones on your event GO Pass to unlock bonuses: starting at Rank 10, 2× XP for spinning PokéStops (3× with GO Pass Deluxe), and starting at Rank 20, 1/2 Egg Hatch Distance when Eggs are placed in Incubators during the event (1/4 with GO Pass Deluxe). Keep an eye out for additional bonus tasks for this GO Pass during the event. You may encounter event-themed Pokémon in the wild, including Mankey, Machop, Makuhita, Scraggy, and more, and Galarian Farfetch’d, Tyrogue, Riolu, and Clobbopus will hatch from 5 km Eggs. If you’re lucky, you may encounter or hatch a Shiny one. Event-themed Field Research tasks award encounters with Mankey, Machop, Scraggy, Crabrawler, Clobbopus, and Flamigo, and from Friday, January 8, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time, Field Research tasks also award Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus. A free Timed Research rewards 12,600 XP, 12,600 Stardust, 20 Rare Candy, 10 Rare Candy XL, and an encounter with Pikachu wearing a marathon visor; its tasks must be completed and rewards claimed before Monday, January 11, 2027, at 8:00 p.m. local time. Trainers automatically receive GO Pass: Winter Marathon on Tuesday, January 5, at 10:00 a.m. local time, and there’s no daily GO Points limit from Saturday, January 9, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time. GO Pass Deluxe costs US$4.99, and GO Pass Deluxe + 6 Ranks costs US$6.99. Rewards unlocked in the GO Pass expire Wednesday, January 13, 2027, at 8:00 p.m. local time.", sections: [
     { heading: "Event Window", items: [
@@ -10871,7 +10973,7 @@ function renderNewsDetail(announcement, th) {
         <h2 style="margin:0;font-size:20px;font-weight:800;color:${th.text};line-height:1.3">${esc(announcement.title)}</h2>
       </div>
       <div style="padding:20px 20px 24px;display:flex;flex-direction:column;gap:20px">
-        <p style="margin:0;font-size:14.5px;color:${th.textSecondary};line-height:1.65">${esc(announcement.fullBody)}</p>
+        ${announcement.fullBody ? `<p style="margin:0;font-size:14.5px;color:${th.textSecondary};line-height:1.65">${esc(announcement.fullBody)}</p>` : ""}
         ${announcement.url ? `<a href="${announcement.url}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-self:flex-start;align-items:center;gap:6px;font-size:13px;font-weight:600;color:${th.tagText(announcement.tag)};text-decoration:none;padding:8px 14px;border:1.5px solid ${th.tagText(announcement.tag)}40;border-radius:10px;background:${th.tagBg(announcement.tag)};transition:all 0.2s ease" onmouseenter="this.style.borderColor='${th.tagText(announcement.tag)}'" onmouseleave="this.style.borderColor='${th.tagText(announcement.tag)}40'">\uD83D\uDD17 For more information, click here</a>` : ""}
         ${announcement.sections ? announcement.sections.map(s => {
           // The Dynamax marker (dynamax-icon(white).webp) is a solid-white silhouette — invisible
