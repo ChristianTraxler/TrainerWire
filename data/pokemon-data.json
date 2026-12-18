@@ -2635,6 +2635,12 @@
    "Fighting"
   ]
  },
+ "Mantine": {
+  "types": [
+   "Water",
+   "Flying"
+  ]
+ },
  "Mantyke": {
   "types": [
    "Water",
@@ -5488,6 +5494,11 @@
   ],
   "cp": "779–838"
  },
+ "Wailord": {
+  "types": [
+   "Water"
+  ]
+ },
  "Walrein": {
   "types": [
    "Ice",
@@ -5567,6 +5578,11 @@
   "types": [
    "Water",
    "Flying"
+  ]
+ },
+ "Wishiwashi": {
+  "types": [
+   "Water"
   ]
  },
  "Wobbuffet": {
@@ -5825,7 +5841,10 @@
  "Pyukumuku": {
   "types": [
    "Water"
-  ]
+  ],
+  "cp": "729–784",
+  "cpBoost": "912–980",
+  "weather": "Rainy"
  },
  "Slowking": {
   "types": [
